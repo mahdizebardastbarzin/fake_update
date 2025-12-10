@@ -1,0 +1,6 @@
+opencv-python
+numpy
+pillow
+pynput
+sounddevice
+soundfile
