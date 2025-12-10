@@ -206,4 +206,5 @@ Please operate this repository only within lawful, ethical, and consented enviro
 
 ---
 
-*Generated README — bilingual, structured, and ready for the repository.*
+*Generated README — bilingual, structured, and ready for the repository by Mahdi Zebardast Barzin.*
+
